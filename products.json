@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": "iPhone 18 Pro",
+    "category": "gadgets",
+    "price": 115000,
+    "rating": 4.9,
+    "isAvailable": true,
+    "image": "images/images-2.jpeg",
+    "description": "Флагманский смартфон Apple на чипе A20 Pro с переменной диафрагмой основной камеры."
+  },
+  {
+    "id": 2,
+    "title": "Haval F7",
+    "category": "auto",
+    "price": 3099000,
+    "rating": 4.6,
+    "isAvailable": true,
+    "image": "images/images-3.jpeg",
+    "description": "Кроссовер с двумя турбомоторами и 7-ступенчатым роботом."
+  },
+  {
+    "id": 3,
+    "title": "Dyson Spot+Scrub Ai",
+    "category": "home",
+    "price": 60000,
+    "rating": 4.7,
+    "isAvailable": true,
+    "image": "images/images-4.jpeg",
+    "description": "Робот-пылесос с влажной уборкой и распознаванием объектов."
+  },
+  {
+    "id": 4,
+    "title": "Наушники SoundPeak Air",
+    "category": "gadgets",
+    "price": 7990,
+    "rating": 4.4,
+    "isAvailable": true,
+    "image": "images/headphones.jpeg",
+    "description": "Беспроводные наушники с шумоподавлением."
+  },
+  {
+    "id": 5,
+    "title": "Смарт-часы Pulse 3",
+    "category": "gadgets",
+    "price": 12490,
+    "rating": 4.3,
+    "isAvailable": false,
+    "image": "images/watch.jpeg",
+    "description": "Часы с пульсометром и неделей автономной работы."
+  },
+  {
+    "id": 6,
+    "title": "Кофемашина Barista Home",
+    "category": "home",
+    "price": 19990,
+    "rating": 4.7,
+    "isAvailable": true,
+    "image": "images/coffee.jpeg",
+    "description": "Эспрессо и капучино дома."
+  },
+  {
+    "id": 7,
+    "title": "Очиститель воздуха Breeze",
+    "category": "home",
+    "price": 14990,
+    "rating": 4.5,
+    "isAvailable": true,
+    "image": "images/purifier.jpeg",
+    "description": "HEPA-фильтр для комнаты до 35 м²."
+  },
+  {
+    "id": 8,
+    "title": "Видеорегистратор RoadEye",
+    "category": "auto",
+    "price": 8990,
+    "rating": 4.2,
+    "isAvailable": true,
+    "image": "images/dashcam.jpeg",
+    "description": "Запись в Full HD с ночным режимом."
+  },
+  {
+    "id": 9,
+    "title": "Автокомпрессор AirGo",
+    "category": "auto",
+    "price": 3490,
+    "rating": 4.6,
+    "isAvailable": true,
+    "image": "images/compressor.jpeg",
+    "description": "Компактный компрессор с автоотключением."
+  }
+]
